@@ -1,0 +1,290 @@
+[
+  {
+    "scenario_id": "LC-01",
+    "action": "update",
+    "doc_id": "NWR-HR-03",
+    "company": "Northwind Retail",
+    "department": "HR",
+    "title": "Code of Conduct",
+    "performed_by": "nwr-u004",
+    "proof": {
+      "question": "By when must the annual Code of Conduct training be completed?",
+      "asked_by": {
+        "role": "Employee",
+        "department": "Operations"
+      },
+      "before": {
+        "status": "Answered",
+        "answer": "Every year by 31 March (within 30 days of joining)."
+      },
+      "after": {
+        "status": "Answered",
+        "answer": "Every year by 31 January (within 15 days of joining)."
+      },
+      "stale_fact": "31 March"
+    },
+    "new_document": {
+      "doc_id": "NWR-HR-03",
+      "company": "Northwind Retail",
+      "department": "HR",
+      "title": "Code of Conduct",
+      "version": 2,
+      "effective_from": "2026-12-01T00:00:00+05:30",
+      "superseded_on": null,
+      "access_level": "All staff",
+      "format": "md",
+      "file_path": "data/staging/northwind-retail/NWR-HR-03_v2.md",
+      "uploaded_by": "nwr-u004",
+      "uploaded_at": "2026-11-24T11:00:00+05:30"
+    },
+    "replaces_version": 1
+  },
+  {
+    "scenario_id": "LC-02",
+    "action": "update",
+    "doc_id": "NWR-FIN-06",
+    "company": "Northwind Retail",
+    "department": "Finance",
+    "title": "Corporate Card Guidelines",
+    "performed_by": "nwr-u008",
+    "proof": {
+      "question": "What is the single transaction limit on the corporate card?",
+      "asked_by": {
+        "role": "Employee",
+        "department": "Finance"
+      },
+      "before": {
+        "status": "Answered",
+        "answer": "INR 50,000 per transaction."
+      },
+      "after": {
+        "status": "Answered",
+        "answer": "INR 75,000 per transaction."
+      },
+      "stale_fact": "INR 50,000"
+    },
+    "new_document": {
+      "doc_id": "NWR-FIN-06",
+      "company": "Northwind Retail",
+      "department": "Finance",
+      "title": "Corporate Card Guidelines",
+      "version": 2,
+      "effective_from": "2026-12-01T00:00:00+05:30",
+      "superseded_on": null,
+      "access_level": "All staff",
+      "format": "md",
+      "file_path": "data/staging/northwind-retail/NWR-FIN-06_v2.md",
+      "uploaded_by": "nwr-u008",
+      "uploaded_at": "2026-11-24T11:00:00+05:30"
+    },
+    "replaces_version": 1
+  },
+  {
+    "scenario_id": "LC-03",
+    "action": "delete",
+    "doc_id": "NWR-OPS-09",
+    "company": "Northwind Retail",
+    "department": "Operations",
+    "title": "Legacy Gift Card Procedure",
+    "performed_by": "nwr-u016",
+    "proof": {
+      "question": "What is the fee to reissue a damaged legacy gift card?",
+      "asked_by": {
+        "role": "Employee",
+        "department": "Operations"
+      },
+      "before": {
+        "status": "Answered",
+        "answer": "INR 150."
+      },
+      "after": {
+        "status": "Not in knowledge base",
+        "answer": null
+      },
+      "stale_fact": "INR 150"
+    }
+  },
+  {
+    "scenario_id": "LC-04",
+    "action": "upload",
+    "doc_id": "NWR-OPS-10",
+    "company": "Northwind Retail",
+    "department": "Operations",
+    "title": "Festive Season Staffing Plan",
+    "performed_by": "nwr-u016",
+    "proof": {
+      "question": "How many temporary staff does a flagship store add for the festive season?",
+      "asked_by": {
+        "role": "Manager",
+        "department": "Operations"
+      },
+      "before": {
+        "status": "Not in knowledge base",
+        "answer": null
+      },
+      "after": {
+        "status": "Answered",
+        "answer": "8 temporary staff."
+      },
+      "stale_fact": null
+    },
+    "new_document": {
+      "doc_id": "NWR-OPS-10",
+      "company": "Northwind Retail",
+      "department": "Operations",
+      "title": "Festive Season Staffing Plan",
+      "version": 1,
+      "effective_from": "2026-12-15T00:00:00+05:30",
+      "superseded_on": null,
+      "access_level": "Department",
+      "format": "docx",
+      "file_path": "data/staging/northwind-retail/NWR-OPS-10_v1.docx",
+      "uploaded_by": "nwr-u016",
+      "uploaded_at": "2026-12-08T11:00:00+05:30"
+    }
+  },
+  {
+    "scenario_id": "LC-05",
+    "action": "delete",
+    "doc_id": "NWL-FIN-09",
+    "company": "Northwind Logistics",
+    "department": "Finance",
+    "title": "Legacy Fuel Card Procedure",
+    "performed_by": "nwl-u008",
+    "proof": {
+      "question": "What is the monthly limit on a legacy fuel card?",
+      "asked_by": {
+        "role": "Employee",
+        "department": "Finance"
+      },
+      "before": {
+        "status": "Answered",
+        "answer": "INR 8,000 per month."
+      },
+      "after": {
+        "status": "Not in knowledge base",
+        "answer": null
+      },
+      "stale_fact": "INR 8,000"
+    }
+  },
+  {
+    "scenario_id": "LC-06",
+    "action": "update",
+    "doc_id": "NWL-IT-01",
+    "company": "Northwind Logistics",
+    "department": "IT",
+    "title": "Acceptable Use Policy",
+    "performed_by": "nwl-u012",
+    "proof": {
+      "question": "How much personal internet use is allowed during the working day?",
+      "asked_by": {
+        "role": "Employee",
+        "department": "Operations"
+      },
+      "before": {
+        "status": "Answered",
+        "answer": "Reasonable personal use is allowed outside core hours."
+      },
+      "after": {
+        "status": "Answered",
+        "answer": "Limited to 30 minutes per working day."
+      },
+      "stale_fact": "outside core hours"
+    },
+    "new_document": {
+      "doc_id": "NWL-IT-01",
+      "company": "Northwind Logistics",
+      "department": "IT",
+      "title": "Acceptable Use Policy",
+      "version": 2,
+      "effective_from": "2026-12-01T00:00:00+05:30",
+      "superseded_on": null,
+      "access_level": "All staff",
+      "format": "md",
+      "file_path": "data/staging/northwind-logistics/NWL-IT-01_v2.md",
+      "uploaded_by": "nwl-u012",
+      "uploaded_at": "2026-11-24T11:00:00+05:30"
+    },
+    "replaces_version": 1
+  },
+  {
+    "scenario_id": "LC-07",
+    "action": "update",
+    "doc_id": "NWL-OPS-07",
+    "company": "Northwind Logistics",
+    "department": "Operations",
+    "title": "Shipment Damage Claims Procedure",
+    "performed_by": "nwl-u016",
+    "proof": {
+      "question": "Within how many days of delivery must a damage claim be raised?",
+      "asked_by": {
+        "role": "Employee",
+        "department": "Operations"
+      },
+      "before": {
+        "status": "Answered",
+        "answer": "Within 7 calendar days."
+      },
+      "after": {
+        "status": "Answered",
+        "answer": "Within 10 calendar days."
+      },
+      "stale_fact": "7 calendar days"
+    },
+    "new_document": {
+      "doc_id": "NWL-OPS-07",
+      "company": "Northwind Logistics",
+      "department": "Operations",
+      "title": "Shipment Damage Claims Procedure",
+      "version": 2,
+      "effective_from": "2026-12-01T00:00:00+05:30",
+      "superseded_on": null,
+      "access_level": "All staff",
+      "format": "md",
+      "file_path": "data/staging/northwind-logistics/NWL-OPS-07_v2.md",
+      "uploaded_by": "nwl-u016",
+      "uploaded_at": "2026-11-24T11:00:00+05:30"
+    },
+    "replaces_version": 1
+  },
+  {
+    "scenario_id": "LC-08",
+    "action": "upload",
+    "doc_id": "NWL-OPS-09",
+    "company": "Northwind Logistics",
+    "department": "Operations",
+    "title": "Winter Fog Driving Advisory",
+    "performed_by": "nwl-u016",
+    "proof": {
+      "question": "What is the maximum speed when visibility is between 50 and 200 metres in fog?",
+      "asked_by": {
+        "role": "Employee",
+        "department": "Operations"
+      },
+      "before": {
+        "status": "Not in knowledge base",
+        "answer": null
+      },
+      "after": {
+        "status": "Answered",
+        "answer": "40 km/h, with hazard lights on."
+      },
+      "stale_fact": null
+    },
+    "new_document": {
+      "doc_id": "NWL-OPS-09",
+      "company": "Northwind Logistics",
+      "department": "Operations",
+      "title": "Winter Fog Driving Advisory",
+      "version": 1,
+      "effective_from": "2026-12-15T00:00:00+05:30",
+      "superseded_on": null,
+      "access_level": "All staff",
+      "format": "pdf",
+      "file_path": "data/staging/northwind-logistics/NWL-OPS-09_v1.pdf",
+      "uploaded_by": "nwl-u016",
+      "uploaded_at": "2026-12-08T11:00:00+05:30"
+    }
+  }
+]

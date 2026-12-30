@@ -1,0 +1,3 @@
+NAME                       READY   STATUS    RESTARTS   AGE
+api-74bf78d5c7-79fb2       0/1     Running   0          45s
+frontend-fc6cbcd9b-n9ntd   1/1     Running   0          48s

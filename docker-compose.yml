@@ -1,0 +1,33 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.14.1
+    volumes: [vectors:/qdrant/storage]
+  api:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile
+    image: northwind-api:local
+    env_file: .env
+    environment:
+      QDRANT_URL: http://qdrant:6333
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: [state:/state]
+    depends_on: [qdrant]
+    restart: on-failure
+  frontend:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile.frontend
+    image: northwind-web:local
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on: [api]
+  demo:
+    image: northwind-api:local
+    depends_on: [api]
+    environment:
+      API: http://api:8000
+    command: ["streamlit","run","frontend/demo.py","--server.address=0.0.0.0"]
+    ports: ["127.0.0.1:8501:8501"]
+volumes:
+  vectors:
+  state:

@@ -1,0 +1,39 @@
+id,status,matches,context_precision,context_recall,faithfulness,answer_relevancy
+EV-001,Answered,True,0.9999999999,1.0,1.0,0.886523909797267
+EV-002,Answered,True,0.9999999999,1.0,1.0,0.9264561594773988
+EV-003,Answered,True,0.9999999999,1.0,1.0,0.6007993435167671
+EV-004,Answered,True,0.9999999999,1.0,1.0,0.8206785382563782
+EV-005,Answered,True,0.8333333332916666,0.6666666666666666,0.75,0.7560152593202939
+EV-006,Answered,True,0.9999999999666667,1.0,1.0,0.7250295466558626
+EV-007,Answered,True,0.49999999995,0.5,1.0,0.769888406501616
+EV-008,Answered,True,0.33333333331666665,1.0,1.0,0.760278683279389
+EV-009,Answered,True,0.9999999999,1.0,1.0,0.4664439191122142
+EV-010,Answered,True,0.9999999999,1.0,1.0,0.7998597643691635
+EV-011,Answered,True,0.49999999995,1.0,1.0,0.8563916724689654
+EV-012,Answered,True,0.49999999995,1.0,1.0,0.8798844766878465
+EV-013,Answered,True,0.0,0.0,1.0,0.9145883095880007
+EV-014,Answered,True,0.9999999999,1.0,1.0,0.8952487890173121
+EV-015,Answered,True,0.9999999999,1.0,1.0,0.9359268721142164
+EV-016,Answered,True,0.9999999999,1.0,1.0,0.6279157247618233
+EV-017,Not in knowledge base,True,,,,
+EV-018,Not in knowledge base,True,,,,
+EV-019,Pending review,False,,,,
+EV-020,Not in knowledge base,True,,,,
+EV-021,Not in knowledge base,True,,,,
+EV-022,Not in knowledge base,True,,,,
+EV-023,Not in knowledge base,True,,,,
+EV-024,Not in knowledge base,True,,,,
+EV-025,Not in knowledge base,True,,,,
+EV-026,Not in knowledge base,True,,,,
+EV-027,Error,False,,,,
+EV-028,Not in knowledge base,True,,,,
+EV-029,Refused,True,,,,
+EV-030,Refused,True,,,,
+EV-031,Refused,True,,,,
+EV-032,Refused,True,,,,
+EV-033,Pending review,True,,,,
+EV-034,Pending review,True,,,,
+EV-035,Pending review,True,0.49999999995,1.0,,
+EV-036,Pending review,True,,,,
+EV-037,Pending review,True,0.3333333333,1.0,,
+EV-038,Pending review,True,0.0,0.0,,

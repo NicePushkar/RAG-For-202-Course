@@ -1,0 +1,21 @@
+name: capstone
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      qdrant:
+        image: qdrant/qdrant:v1.14.1
+        ports: ["6333:6333"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements.txt
+      - run: ruff check backend frontend tests scripts evaluation
+      - run: python -m pytest -v tests
+      - run: docker build -f deployment/Dockerfile -t northwind-api:${{ github.sha }} .
+      - run: docker build -f deployment/Dockerfile.frontend -t northwind-web:${{ github.sha }} .

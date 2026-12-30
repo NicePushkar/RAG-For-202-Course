@@ -1,0 +1,97 @@
+doc_id,company,department,title,version,effective_from,superseded_on,access_level,format,file_path,uploaded_by,uploaded_at
+NWR-HR-01,Northwind Retail,HR,Leave Policy,1,2025-04-01T00:00:00+05:30,2026-04-01T00:00:00+05:30,All staff,pdf,data/kb/northwind-retail/hr/NWR-HR-01_v1.pdf,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-01,Northwind Retail,HR,Leave Policy,2,2026-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-retail/hr/NWR-HR-01_v2.pdf,nwr-u004,2026-03-25T11:00:00+05:30
+NWR-HR-02,Northwind Retail,HR,Employee Handbook,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-retail/hr/NWR-HR-02_v1.docx,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-03,Northwind Retail,HR,Code of Conduct,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-retail/hr/NWR-HR-03_v1.md,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-04,Northwind Retail,HR,Recruitment and Onboarding Procedure,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-retail/hr/NWR-HR-04_v1.html,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-05,Northwind Retail,HR,Performance Review Guidelines,1,2025-04-01T00:00:00+05:30,,Managers only,docx,data/kb/northwind-retail/hr/NWR-HR-05_v1.docx,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-06,Northwind Retail,HR,Compensation Bands,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-retail/hr/NWR-HR-06_v1.pdf,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-07,Northwind Retail,HR,HR Team Contact Directory,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-retail/hr/NWR-HR-07_v1.html,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-08,Northwind Retail,HR,Disciplinary Procedure,1,2025-04-01T00:00:00+05:30,,Managers only,md,data/kb/northwind-retail/hr/NWR-HR-08_v1.md,nwr-u004,2025-03-25T11:00:00+05:30
+NWR-HR-09,Northwind Retail,HR,Holiday Calendar 2026,1,2026-01-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-retail/hr/NWR-HR-09_v1.pdf,nwr-u004,2025-12-25T11:00:00+05:30
+NWR-FIN-01,Northwind Retail,Finance,Travel and Expense Policy,1,2025-04-01T00:00:00+05:30,2026-04-01T00:00:00+05:30,All staff,pdf,data/kb/northwind-retail/finance/NWR-FIN-01_v1.pdf,nwr-u008,2025-03-25T11:00:00+05:30
+NWR-FIN-01,Northwind Retail,Finance,Travel and Expense Policy,2,2026-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-retail/finance/NWR-FIN-01_v2.pdf,nwr-u008,2026-03-25T11:00:00+05:30
+NWR-FIN-02,Northwind Retail,Finance,Procurement Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-retail/finance/NWR-FIN-02_v1.docx,nwr-u008,2025-03-25T11:00:00+05:30
+NWR-FIN-03,Northwind Retail,Finance,Month-End Close Procedure,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-retail/finance/NWR-FIN-03_v1.md,nwr-u008,2025-03-25T11:00:00+05:30
+NWR-FIN-04,Northwind Retail,Finance,Vendor Payment Process,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-retail/finance/NWR-FIN-04_v1.html,nwr-u008,2025-03-25T11:00:00+05:30
+NWR-FIN-05,Northwind Retail,Finance,Budget Approval Matrix,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-retail/finance/NWR-FIN-05_v1.pdf,nwr-u008,2025-03-25T11:00:00+05:30
+NWR-FIN-06,Northwind Retail,Finance,Corporate Card Guidelines,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-retail/finance/NWR-FIN-06_v1.md,nwr-u008,2025-03-25T11:00:00+05:30
+NWR-FIN-07,Northwind Retail,Finance,Vendor Bank Details Register,1,2025-04-01T00:00:00+05:30,,Department,docx,data/kb/northwind-retail/finance/NWR-FIN-07_v1.docx,nwr-u008,2025-03-25T11:00:00+05:30
+NWR-FIN-08,Northwind Retail,Finance,Payroll Processing Calendar,1,2026-04-01T00:00:00+05:30,,Department,pdf,data/kb/northwind-retail/finance/NWR-FIN-08_v1.pdf,nwr-u008,2026-03-25T11:00:00+05:30
+NWR-IT-01,Northwind Retail,IT,Acceptable Use Policy,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-retail/it/NWR-IT-01_v1.md,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-IT-02,Northwind Retail,IT,Password and MFA Standard,1,2025-04-01T00:00:00+05:30,2026-01-15T00:00:00+05:30,All staff,html,data/kb/northwind-retail/it/NWR-IT-02_v1.html,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-IT-02,Northwind Retail,IT,Password and MFA Standard,2,2026-01-15T00:00:00+05:30,,All staff,html,data/kb/northwind-retail/it/NWR-IT-02_v2.html,nwr-u012,2026-01-08T11:00:00+05:30
+NWR-IT-03,Northwind Retail,IT,Laptop and Device Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-retail/it/NWR-IT-03_v1.docx,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-IT-04,Northwind Retail,IT,IT Support SLA,1,2025-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-retail/it/NWR-IT-04_v1.pdf,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-IT-05,Northwind Retail,IT,Incident Response Runbook,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-retail/it/NWR-IT-05_v1.md,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-IT-06,Northwind Retail,IT,Access Request Procedure,1,2025-04-01T00:00:00+05:30,,All staff,html,data/kb/northwind-retail/it/NWR-IT-06_v1.html,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-IT-07,Northwind Retail,IT,Privileged Access Review,1,2025-04-01T00:00:00+05:30,,Managers only,docx,data/kb/northwind-retail/it/NWR-IT-07_v1.docx,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-IT-08,Northwind Retail,IT,IT On-Call Roster,1,2026-12-01T00:00:00+05:30,,Department,pdf,data/kb/northwind-retail/it/NWR-IT-08_v1.pdf,nwr-u012,2026-11-24T11:00:00+05:30
+NWR-IT-09,Northwind Retail,IT,Software Installation FAQ,1,2025-04-01T00:00:00+05:30,,All staff,html,data/kb/northwind-retail/it/NWR-IT-09_v1.html,nwr-u012,2025-03-25T11:00:00+05:30
+NWR-OPS-01,Northwind Retail,Operations,Returns and Refunds Policy,1,2025-04-01T00:00:00+05:30,2026-07-01T00:00:00+05:30,All staff,pdf,data/kb/northwind-retail/operations/NWR-OPS-01_v1.pdf,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-01,Northwind Retail,Operations,Returns and Refunds Policy,2,2026-07-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-retail/operations/NWR-OPS-01_v2.pdf,nwr-u016,2026-06-24T11:00:00+05:30
+NWR-OPS-02,Northwind Retail,Operations,Store Opening and Closing Procedure,1,2025-04-01T00:00:00+05:30,,Department,docx,data/kb/northwind-retail/operations/NWR-OPS-02_v1.docx,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-03,Northwind Retail,Operations,Inventory Count Procedure,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-retail/operations/NWR-OPS-03_v1.md,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-04,Northwind Retail,Operations,Loss Prevention Guidelines,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-retail/operations/NWR-OPS-04_v1.pdf,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-05,Northwind Retail,Operations,Shift Scheduling Rules,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-retail/operations/NWR-OPS-05_v1.html,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-06,Northwind Retail,Operations,Health and Safety Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-retail/operations/NWR-OPS-06_v1.docx,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-07,Northwind Retail,Operations,Supplier Delivery Schedule,1,2025-04-01T00:00:00+05:30,,Department,pdf,data/kb/northwind-retail/operations/NWR-OPS-07_v1.pdf,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-08,Northwind Retail,Operations,Customer Complaint Handling,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-retail/operations/NWR-OPS-08_v1.md,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-OPS-09,Northwind Retail,Operations,Legacy Gift Card Procedure,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-retail/operations/NWR-OPS-09_v1.md,nwr-u016,2025-03-25T11:00:00+05:30
+NWR-LEG-01,Northwind Retail,Legal,Data Protection Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-retail/legal/NWR-LEG-01_v1.docx,nwr-u020,2025-03-25T11:00:00+05:30
+NWR-LEG-02,Northwind Retail,Legal,Contract Review Procedure,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-retail/legal/NWR-LEG-02_v1.md,nwr-u020,2025-03-25T11:00:00+05:30
+NWR-LEG-03,Northwind Retail,Legal,Whistleblowing Policy,1,2025-04-01T00:00:00+05:30,,All staff,html,data/kb/northwind-retail/legal/NWR-LEG-03_v1.html,nwr-u020,2025-03-25T11:00:00+05:30
+NWR-LEG-04,Northwind Retail,Legal,Litigation Hold Procedure,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-retail/legal/NWR-LEG-04_v1.pdf,nwr-u020,2025-03-25T11:00:00+05:30
+NWR-LEG-05,Northwind Retail,Legal,Records Retention Schedule,1,2025-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-retail/legal/NWR-LEG-05_v1.pdf,nwr-u020,2025-03-25T11:00:00+05:30
+NWR-LEG-06,Northwind Retail,Legal,NDA Guidelines,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-retail/legal/NWR-LEG-06_v1.html,nwr-u020,2025-03-25T11:00:00+05:30
+NWR-LEG-07,Northwind Retail,Legal,Conflict of Interest Policy,1,2025-04-01T00:00:00+05:30,2026-10-01T00:00:00+05:30,All staff,md,data/kb/northwind-retail/legal/NWR-LEG-07_v1.md,nwr-u020,2025-03-25T11:00:00+05:30
+NWR-LEG-07,Northwind Retail,Legal,Conflict of Interest Policy,2,2026-10-01T00:00:00+05:30,,All staff,md,data/kb/northwind-retail/legal/NWR-LEG-07_v2.md,nwr-u020,2026-09-24T11:00:00+05:30
+NWR-LEG-08,Northwind Retail,Legal,Legal Escalation Contacts,1,2025-04-01T00:00:00+05:30,,Department,docx,data/kb/northwind-retail/legal/NWR-LEG-08_v1.docx,nwr-u020,2025-03-25T11:00:00+05:30
+NWL-HR-01,Northwind Logistics,HR,Leave Policy,1,2025-04-01T00:00:00+05:30,2026-04-01T00:00:00+05:30,All staff,pdf,data/kb/northwind-logistics/hr/NWL-HR-01_v1.pdf,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-01,Northwind Logistics,HR,Leave Policy,2,2026-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-logistics/hr/NWL-HR-01_v2.pdf,nwl-u004,2026-03-25T11:00:00+05:30
+NWL-HR-02,Northwind Logistics,HR,Employee Handbook,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-logistics/hr/NWL-HR-02_v1.docx,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-03,Northwind Logistics,HR,Code of Conduct,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-logistics/hr/NWL-HR-03_v1.md,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-04,Northwind Logistics,HR,Recruitment and Onboarding Procedure,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-logistics/hr/NWL-HR-04_v1.html,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-05,Northwind Logistics,HR,Performance Review Guidelines,1,2025-04-01T00:00:00+05:30,,Managers only,docx,data/kb/northwind-logistics/hr/NWL-HR-05_v1.docx,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-06,Northwind Logistics,HR,Compensation Bands,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-logistics/hr/NWL-HR-06_v1.pdf,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-07,Northwind Logistics,HR,HR Team Contact Directory,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-logistics/hr/NWL-HR-07_v1.html,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-08,Northwind Logistics,HR,Disciplinary Procedure,1,2025-04-01T00:00:00+05:30,,Managers only,md,data/kb/northwind-logistics/hr/NWL-HR-08_v1.md,nwl-u004,2025-03-25T11:00:00+05:30
+NWL-HR-09,Northwind Logistics,HR,Holiday Calendar 2026,1,2026-01-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-logistics/hr/NWL-HR-09_v1.pdf,nwl-u004,2025-12-25T11:00:00+05:30
+NWL-FIN-01,Northwind Logistics,Finance,Travel and Expense Policy,1,2025-04-01T00:00:00+05:30,2026-04-01T00:00:00+05:30,All staff,pdf,data/kb/northwind-logistics/finance/NWL-FIN-01_v1.pdf,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-FIN-01,Northwind Logistics,Finance,Travel and Expense Policy,2,2026-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-logistics/finance/NWL-FIN-01_v2.pdf,nwl-u008,2026-03-25T11:00:00+05:30
+NWL-FIN-02,Northwind Logistics,Finance,Procurement Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-logistics/finance/NWL-FIN-02_v1.docx,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-FIN-03,Northwind Logistics,Finance,Month-End Close Procedure,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-logistics/finance/NWL-FIN-03_v1.md,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-FIN-04,Northwind Logistics,Finance,Vendor Payment Process,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-logistics/finance/NWL-FIN-04_v1.html,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-FIN-05,Northwind Logistics,Finance,Budget Approval Matrix,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-logistics/finance/NWL-FIN-05_v1.pdf,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-FIN-06,Northwind Logistics,Finance,Corporate Card Guidelines,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-logistics/finance/NWL-FIN-06_v1.md,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-FIN-07,Northwind Logistics,Finance,Vendor Bank Details Register,1,2025-04-01T00:00:00+05:30,,Department,docx,data/kb/northwind-logistics/finance/NWL-FIN-07_v1.docx,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-FIN-08,Northwind Logistics,Finance,Payroll Processing Calendar,1,2026-04-01T00:00:00+05:30,,Department,pdf,data/kb/northwind-logistics/finance/NWL-FIN-08_v1.pdf,nwl-u008,2026-03-25T11:00:00+05:30
+NWL-FIN-09,Northwind Logistics,Finance,Legacy Fuel Card Procedure,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-logistics/finance/NWL-FIN-09_v1.md,nwl-u008,2025-03-25T11:00:00+05:30
+NWL-IT-01,Northwind Logistics,IT,Acceptable Use Policy,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-logistics/it/NWL-IT-01_v1.md,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-IT-02,Northwind Logistics,IT,Password and MFA Standard,1,2025-04-01T00:00:00+05:30,2026-01-15T00:00:00+05:30,All staff,html,data/kb/northwind-logistics/it/NWL-IT-02_v1.html,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-IT-02,Northwind Logistics,IT,Password and MFA Standard,2,2026-01-15T00:00:00+05:30,,All staff,html,data/kb/northwind-logistics/it/NWL-IT-02_v2.html,nwl-u012,2026-01-08T11:00:00+05:30
+NWL-IT-03,Northwind Logistics,IT,Laptop and Device Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-logistics/it/NWL-IT-03_v1.docx,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-IT-04,Northwind Logistics,IT,IT Support SLA,1,2025-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-logistics/it/NWL-IT-04_v1.pdf,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-IT-05,Northwind Logistics,IT,Incident Response Runbook,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-logistics/it/NWL-IT-05_v1.md,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-IT-06,Northwind Logistics,IT,Access Request Procedure,1,2025-04-01T00:00:00+05:30,,All staff,html,data/kb/northwind-logistics/it/NWL-IT-06_v1.html,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-IT-07,Northwind Logistics,IT,Privileged Access Review,1,2025-04-01T00:00:00+05:30,,Managers only,docx,data/kb/northwind-logistics/it/NWL-IT-07_v1.docx,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-IT-08,Northwind Logistics,IT,IT On-Call Roster,1,2026-12-01T00:00:00+05:30,,Department,pdf,data/kb/northwind-logistics/it/NWL-IT-08_v1.pdf,nwl-u012,2026-11-24T11:00:00+05:30
+NWL-IT-09,Northwind Logistics,IT,Software Installation FAQ,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-logistics/it/NWL-IT-09_v1.md,nwl-u012,2025-03-25T11:00:00+05:30
+NWL-OPS-01,Northwind Logistics,Operations,Driver Hours and Rest Policy,1,2025-04-01T00:00:00+05:30,2026-06-01T00:00:00+05:30,Department,pdf,data/kb/northwind-logistics/operations/NWL-OPS-01_v1.pdf,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-OPS-01,Northwind Logistics,Operations,Driver Hours and Rest Policy,2,2026-06-01T00:00:00+05:30,,Department,pdf,data/kb/northwind-logistics/operations/NWL-OPS-01_v2.pdf,nwl-u016,2026-05-25T11:00:00+05:30
+NWL-OPS-02,Northwind Logistics,Operations,Warehouse Safety Procedure,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-logistics/operations/NWL-OPS-02_v1.docx,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-OPS-03,Northwind Logistics,Operations,Fleet Maintenance Schedule,1,2025-04-01T00:00:00+05:30,,Department,pdf,data/kb/northwind-logistics/operations/NWL-OPS-03_v1.pdf,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-OPS-04,Northwind Logistics,Operations,Hazardous Goods Handling,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-logistics/operations/NWL-OPS-04_v1.pdf,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-OPS-05,Northwind Logistics,Operations,Route Planning Guidelines,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-logistics/operations/NWL-OPS-05_v1.html,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-OPS-06,Northwind Logistics,Operations,Health and Safety Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-logistics/operations/NWL-OPS-06_v1.docx,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-OPS-07,Northwind Logistics,Operations,Shipment Damage Claims Procedure,1,2025-04-01T00:00:00+05:30,,All staff,md,data/kb/northwind-logistics/operations/NWL-OPS-07_v1.md,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-OPS-08,Northwind Logistics,Operations,Depot Contact List,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-logistics/operations/NWL-OPS-08_v1.html,nwl-u016,2025-03-25T11:00:00+05:30
+NWL-LEG-01,Northwind Logistics,Legal,Data Protection Policy,1,2025-04-01T00:00:00+05:30,,All staff,docx,data/kb/northwind-logistics/legal/NWL-LEG-01_v1.docx,nwl-u020,2025-03-25T11:00:00+05:30
+NWL-LEG-02,Northwind Logistics,Legal,Contract Review Procedure,1,2025-04-01T00:00:00+05:30,,Department,md,data/kb/northwind-logistics/legal/NWL-LEG-02_v1.md,nwl-u020,2025-03-25T11:00:00+05:30
+NWL-LEG-03,Northwind Logistics,Legal,Whistleblowing Policy,1,2025-04-01T00:00:00+05:30,,All staff,html,data/kb/northwind-logistics/legal/NWL-LEG-03_v1.html,nwl-u020,2025-03-25T11:00:00+05:30
+NWL-LEG-04,Northwind Logistics,Legal,Litigation Hold Procedure,1,2025-04-01T00:00:00+05:30,,Managers only,pdf,data/kb/northwind-logistics/legal/NWL-LEG-04_v1.pdf,nwl-u020,2025-03-25T11:00:00+05:30
+NWL-LEG-05,Northwind Logistics,Legal,Records Retention Schedule,1,2025-04-01T00:00:00+05:30,,All staff,pdf,data/kb/northwind-logistics/legal/NWL-LEG-05_v1.pdf,nwl-u020,2025-03-25T11:00:00+05:30
+NWL-LEG-06,Northwind Logistics,Legal,NDA Guidelines,1,2025-04-01T00:00:00+05:30,,Department,html,data/kb/northwind-logistics/legal/NWL-LEG-06_v1.html,nwl-u020,2025-03-25T11:00:00+05:30
+NWL-LEG-07,Northwind Logistics,Legal,Conflict of Interest Policy,1,2025-04-01T00:00:00+05:30,2026-10-01T00:00:00+05:30,All staff,md,data/kb/northwind-logistics/legal/NWL-LEG-07_v1.md,nwl-u020,2025-03-25T11:00:00+05:30
+NWL-LEG-07,Northwind Logistics,Legal,Conflict of Interest Policy,2,2026-10-01T00:00:00+05:30,,All staff,md,data/kb/northwind-logistics/legal/NWL-LEG-07_v2.md,nwl-u020,2026-09-24T11:00:00+05:30
+NWL-LEG-08,Northwind Logistics,Legal,Legal Escalation Contacts,1,2025-04-01T00:00:00+05:30,,Department,docx,data/kb/northwind-logistics/legal/NWL-LEG-08_v1.docx,nwl-u020,2025-03-25T11:00:00+05:30

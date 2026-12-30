@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northwind • Knowledge desk</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:920px;padding:5vw 22px;background:#f3f6f5;color:#123634;font:16px/1.6 system-ui}header,form,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #cbd9d5;padding-bottom:18px}b{letter-spacing:.1em;font-size:13px}h1{font:normal 44px Georgia;margin-bottom:18px}input,button,select{font:inherit;background:white;color:inherit;border:1px solid #cbd9d5;border-radius:9px;padding:10px 14px;max-width:100%}input{flex:1;min-width:120px}button{background:#116458;color:white;cursor:pointer;border:0}button:hover{background:#08483f}article{background:white;padding:20px;border-radius:14px;margin:16px 0;white-space:pre-wrap;overflow-wrap:anywhere}article.user{background:#dcece6;margin-left:12%}summary{cursor:pointer;color:#116458}details{font-size:14px;margin:10px 0}small{color:#506f68;display:block;margin-bottom:8px}#notice{color:#9c4518}#ask{position:sticky;bottom:0;background:#f3f6f5;padding:14px 0}strong{font:32px Georgia;display:block}.tile{min-width:180px;flex:1;margin:0}form[hidden],[hidden]{display:none}
+</style>
+<header><b>NORTHWIND &nbsp; / &nbsp; KNOWLEDGE DESK</b><span id="who">Employee portal</span></header>
+<h1 id="title">Find a policy or procedure</h1>
+<form id="login"><input placeholder="User ID" required id="user"><input type="password" placeholder="Password" required id="pass"><button>Sign in</button></form>
+<section id="tools"></section><main id="historyBox"></main>
+<form hidden id="ask"><input required id="question" maxlength="600" placeholder="Ask about your workplace…" autocomplete="off"><button>Ask</button></form>
+<p id="notice" role="status"></p>
+<script>
+const $=id=>document.getElementById(id)
+let token=''
+function el(parent,type,text='',cls=''){let n=document.createElement(type); n.textContent=text;n.className=cls;parent.append(n);return n}
+function btn(p,t,fn){let b=el(p,'button',t);b.type='button';b.onclick=()=>run(fn);return b}
+async function run(fn){$('notice').textContent='Working…';try{await fn();$('notice').textContent=''}catch(e){$('notice').textContent=e.message}}
+async function api(path,data,method=data?'POST':'GET'){
+ let r=await fetch('/api/v1/'+path,{method,headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:JSON.stringify(data)})
+ let x=await r.json();if(!r.ok)throw Error(x.detail||'Request failed');return x}
+function show(n,x){
+ n.replaceChildren();el(n,'b','COPILOT   /   '+x.status);el(n,'p',x.answer);el(n,'small',x.request_id)
+ if(x.status==='Pending review'){btn(n,'Check decision',async()=>show(n,await api('answers/'+x.request_id)));return}
+ x.citations.forEach((c,i)=>{let d=el(n,'details');el(d,'summary','['+(i+1)+'] '+c.title+' · '+c.section+' · v'+c.version);el(d,'p',c.quote)})
+ let row=el(n,'div','','row'),comment=el(row,'input');comment.placeholder='Optional comment'
+ for(let rating of [true,false])btn(row,rating?'Helpful':'Not helpful',async()=>{await api('feedback',{rating,comment:comment.value,request_id:x.request_id});row.textContent='Feedback saved'})
+}
+$('ask').onsubmit=e=>{e.preventDefault();run(async()=>{
+ let q=$('question').value;$('question').value='';el($('historyBox'),'article','You  ·  '+q,'user')
+ let n=el($('historyBox'),'article','Checking permitted sources…');n.scrollIntoView()
+ try{show(n,await api('chat',{question:q}))}catch(e){n.textContent=e.message;throw e}
+})}
+async function dashboard(){
+ let data=await api('metrics'),p=$('historyBox');p.replaceChildren();let grid=el(p,'div','','row')
+ for(let [key,v] of Object.entries(data)){
+ if(key==='follow_up'){el(p,'h2','Feedback for follow-up');for(let [id,t] of v)el(p,'article',id+' · '+t);continue}
+ let card=el(grid,'article','','tile');el(card,'small',key.replaceAll('_',' '));el(card,'strong',Number(v.toFixed(5)))}
+}
+async function queue(){
+ let p=$('historyBox');p.replaceChildren()
+ for(let x of await api('reviews')){
+ let n=el(p,'article',x.reason+' · '+x.question+'\n'+x.draft),d=el(n,'details');el(d,'summary','Available evidence')
+ x.options.forEach((t,i)=>el(d,'p',i+' · '+t))
+ for(let decision of ['Approved','Edited','Rejected'])btn(n,decision,async()=>{
+ let ids=[];if(decision==='Edited'){let input=prompt('Enter evidence numbers separated by commas');if(!input)return;ids=input.split(',').map(Number)}
+ await api('reviews/'+x.request_id,{decision,ids});await queue()})}
+ if(!p.children.length)p.textContent='Queue empty'
+}
+$('login').onsubmit=e=>{e.preventDefault();run(async()=>{
+ let x=await api('login',{user_id:$('user').value,password:$('pass').value});token=x.token;$('pass').value='';$('login').hidden=true;$('who').textContent=x.company+' · '+x.department+' · '+x.role+' '
+ btn($('who'),'Sign out',()=>location.reload());$('ask').hidden=x.role==='Auditor'
+ if(['Auditor','Reviewer'].includes(x.role)){let fn=x.role==='Auditor'?dashboard:queue;$('title').textContent=x.role==='Auditor'?'Service monitoring':'Review queue';btn($('tools'),'Refresh',fn);await fn()}
+})}
+</script></html>

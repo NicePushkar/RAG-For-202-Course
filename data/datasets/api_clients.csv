@@ -1,0 +1,6 @@
+client_id,company,name,allowed_endpoints,active
+nwr-svc-intranet,Northwind Retail,Northwind Retail intranet portal,POST /api/v1/chat;POST /api/v1/feedback;GET /api/v1/health,true
+nwr-svc-kbsync,Northwind Retail,Northwind Retail knowledge-base reader,GET /api/v1/documents;GET /api/v1/health,true
+nwl-svc-intranet,Northwind Logistics,Northwind Logistics intranet portal,POST /api/v1/chat;POST /api/v1/feedback;GET /api/v1/health,true
+nwl-svc-kbsync,Northwind Logistics,Northwind Logistics knowledge-base reader,GET /api/v1/documents;GET /api/v1/health,true
+nwl-svc-legacybot,Northwind Logistics,Retired Teams chatbot,POST /api/v1/chat,false

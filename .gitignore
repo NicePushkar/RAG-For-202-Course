@@ -1,0 +1,31 @@
+# Python & caches
+.venv/
+__pycache__/
+*.py[cod]
+.*_cache/
+pytest-cache-files-*/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+kubeconfig
+*.kubeconfig
+
+# Databases & runtime state
+*.db*
+*.sqlite*
+runtime/
+*.log
+
+# Large local artifacts & media
+*.tar
+*.zip
+*.webm
+*.mp4
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

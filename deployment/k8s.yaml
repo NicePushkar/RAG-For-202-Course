@@ -1,0 +1,155 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: copilot}
+data:
+  QDRANT_URL: http://qdrant:6333
+  MODEL: gemini-3.1-flash-lite
+  TOP_K: "6"
+---
+apiVersion: v1
+kind: Secret
+metadata: {name: copilot}
+type: Opaque
+stringData:
+  JWT_SECRET: replace-me
+  DEMO_PASSWORD: replace-me
+  GEMINI_API_KEY: replace-me
+---
+apiVersion: v1
+kind: Service
+metadata: {name: qdrant}
+spec:
+  selector: {app: qdrant}
+  ports: [{port: 6333, targetPort: 6333}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: qdrant}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector: {matchLabels: {app: qdrant}}
+  template:
+    metadata: {labels: {app: qdrant}}
+    spec:
+      containers:
+        - name: qdrant
+          image: qdrant/qdrant:v1.14.1
+          imagePullPolicy: IfNotPresent
+          ports: [{containerPort: 6333}]
+          resources:
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {cpu: "2", memory: 1Gi}
+          startupProbe:
+            httpGet: {path: "/readyz", port: 6333}
+            periodSeconds: 5
+            failureThreshold: 240
+          readinessProbe:
+            httpGet: {path: "/readyz", port: 6333}
+            timeoutSeconds: 8
+          livenessProbe:
+            httpGet: {path: "/readyz", port: 6333}
+            timeoutSeconds: 5
+          volumeMounts:
+            - {name: storage, mountPath: /qdrant/storage}
+      securityContext: {fsGroup: 10001}
+      volumes:
+        - name: storage
+          persistentVolumeClaim: {claimName: qdrant-data}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: qdrant-data}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests: {storage: 1Gi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: api}
+spec:
+  selector: {app: api}
+  ports: [{port: 8000, targetPort: 8000}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: api}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector: {matchLabels: {app: api}}
+  template:
+    metadata: {labels: {app: api}}
+    spec:
+      containers:
+        - name: api
+          image: northwind-api:local
+          imagePullPolicy: IfNotPresent
+          ports: [{containerPort: 8000}]
+          resources:
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {cpu: "2", memory: 4Gi}
+          startupProbe:
+            httpGet: {path: "/api/v1/health", port: 8000}
+            periodSeconds: 5
+            failureThreshold: 240
+          readinessProbe:
+            httpGet: {path: "/api/v1/health?ready=true", port: 8000}
+            timeoutSeconds: 8
+          livenessProbe:
+            httpGet: {path: "/api/v1/health", port: 8000}
+            timeoutSeconds: 5
+          envFrom:
+            - configMapRef: {name: copilot}
+            - secretRef: {name: copilot}
+          volumeMounts:
+            - {name: storage, mountPath: /state}
+      securityContext: {fsGroup: 10001}
+      volumes:
+        - name: storage
+          persistentVolumeClaim: {claimName: api-data}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: api-data}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests: {storage: 1Gi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: frontend}
+spec:
+  selector: {app: frontend}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: frontend}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector: {matchLabels: {app: frontend}}
+  template:
+    metadata: {labels: {app: frontend}}
+    spec:
+      containers:
+        - name: frontend
+          image: northwind-web:local
+          imagePullPolicy: IfNotPresent
+          ports: [{containerPort: 8080}]
+          resources:
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {cpu: "2", memory: 128Mi}
+          startupProbe:
+            httpGet: {path: "/", port: 8080}
+            periodSeconds: 5
+            failureThreshold: 240
+          readinessProbe:
+            httpGet: {path: "/", port: 8080}
+            timeoutSeconds: 8
+          livenessProbe:
+            httpGet: {path: "/", port: 8080}
+            timeoutSeconds: 5

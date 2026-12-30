@@ -1,0 +1,6 @@
+-r requirements.txt
+ragas==0.2.15
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-google-genai==2.1.5
+datasets==3.6.0
